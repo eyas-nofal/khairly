@@ -33,7 +33,6 @@
 | 🎓 **Skill Exchange** | Peer-to-peer tutoring, teaching, and student skill swaps |
 | 👥 **Communities** | University clubs, academic discussions, student polls, and groups |
 | 🤝 **Campus Assistance** | Peer help network for academic and urgent campus support |
-| 🚌 **Trips** | Student carpooling and verified university travel excursions |
 | 🏷️ **Deals** | Student discounts and verified merchant offers across Jordan |
 | 💬 **Messaging** | Secure direct and group student messaging |
 
@@ -78,14 +77,6 @@
   <img src="https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
-### ☁️ Identity, Push & Cloud Infrastructure
-<p>
-  <img src="https://img.shields.io/badge/Firebase%20Auth-JWT%20Verification-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Auth"/>
-  <img src="https://img.shields.io/badge/Firebase-Cloud%20Messaging-FFA000?style=for-the-badge&logo=firebase&logoColor=black" alt="FCM"/>
-  <img src="https://img.shields.io/badge/AWS-ECS%20Fargate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS ECS"/>
-  <img src="https://img.shields.io/badge/AWS-RDS%20%7C%20ElastiCache-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white" alt="AWS RDS"/>
-  <img src="https://img.shields.io/badge/AWS-S3%20%7C%20SQS-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>
-</p>
 
 
 
