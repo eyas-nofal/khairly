@@ -88,49 +88,9 @@
   <img src="https://img.shields.io/badge/AWS-S3%20%7C%20SQS-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>
 </p>
 
-### 🧪 DevOps, CI/CD & Quality
-<p>
-  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Pytest-Async%20Tests-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest"/>
-  <img src="https://img.shields.io/badge/Ruff-Lint%20%26%20Format-D7FF64?style=for-the-badge&logo=ruff&logoColor=black" alt="Ruff"/>
-</p>
 
----
 
-## 🏗️ System Architecture
 
-```mermaid
-flowchart LR
-    subgraph Client["📱 Flutter Client (Android · iOS · Web)"]
-        UI["Feature-First UI + dotLottie"]
-        State["Riverpod 2 + GoRouter"]
-        Local["Hive CE + Secure Storage"]
-    end
-
-    subgraph Backend["⚙️ FastAPI Modular Monolith (Python 3.12)"]
-        API["REST API + Pydantic v2"]
-        Domain["14 Bounded DDD Modules"]
-        Auth["Firebase JWT Verifier"]
-    end
-
-    subgraph Data["🗄️ Data & Cloud Services"]
-        PG[("PostgreSQL 16 + PostGIS 3.4")]
-        RD[("Redis 7 Cache")]
-        AWS["AWS ECS · S3 · SQS"]
-        FB["Firebase Auth & FCM"]
-    end
-
-    UI --> State --> API
-    State --> Local
-    API --> Auth --> FB
-    API --> Domain
-    Domain --> PG
-    Domain --> RD
-    Domain --> AWS
-```
-
----
 
 <div align="center">
 
