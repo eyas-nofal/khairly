@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title description">
+  <title id="title">Khairly logo</title>
+  <desc id="description">Khairly bilingual logo with a green interlocking K symbol.</desc>
+  <rect width="1024" height="1024" fill="#ffffff"/>
+
+  <g fill="none" stroke="#00AF67" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <!-- left chain -->
+    <rect x="238" y="286" width="92" height="330" rx="46"/>
+    <!-- upper-right link -->
+    <path d="M284 352 L405 233 A46 46 0 0 1 470 298 L350 418"/>
+    <!-- lower-right link -->
+    <path d="M284 548 L405 667 A46 46 0 0 0 470 602 L350 482"/>
+    <!-- interlocking diagonals -->
+    <path d="M284 470 C342 412 388 412 438 462 L558 582 A46 46 0 0 1 493 647 L373 527"/>
+  </g>
+
+  <g fill="#00AF67">
+    <text x="550" y="480" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="-3">Khairly</text>
+  </g>
+  <g fill="#007B48" direction="rtl" unicode-bidi="bidi-override">
+    <text x="790" y="585" font-family="Arial, Helvetica, sans-serif" font-size="106" font-weight="700" text-anchor="middle">خيرلي</text>
+  </g>
+</svg>
