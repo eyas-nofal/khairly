@@ -3,8 +3,7 @@
 <!-- Animated Wave Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007B48,100:00AF67&height=210&section=header&text=Khairly&fontSize=72&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Campus%20Community%20%E2%80%A2%20Multi-University%20Student%20Platform&descAlignY=62&descSize=18" width="100%" alt="Khairly Header"/>
 
-<!-- Brand Logo -->
-<img src="assets/khairly-logo.svg" alt="Khairly Logo" width="220"/>
+
 
 <!-- Animated Typing Tagline -->
 <p>
